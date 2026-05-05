@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+:root {
+    --fondo: #1a1a1a;
+    --tarjeta: #2d2d2d;
+    --input-bg: #121212;
+    --texto: #e0e0e0;
+    --acento: #ffffff;
+    --borde: #444444;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: 'Lato', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.form-container {
+    background-color: var(--tarjeta);
+    width: 100%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+header { text-align: center; margin-bottom: 30px; }
+header h1 { font-weight: 300; letter-spacing: 2px; margin-bottom: 5px; }
+header p { color: #888; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+
+section { margin-bottom: 25px; border-top: 1px solid var(--borde); padding-top: 20px; }
+section h3 { font-size: 16px; margin-bottom: 15px; color: var(--acento); }
+
+input, select, textarea {
+    background: var(--input-bg);
+    border: 1px solid var(--borde);
+    color: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+label { font-size: 12px; color: #888; display: block; margin-top: 10px; }
+
+.btn-generar {
+    background: var(--acento);
+    color: black;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-generar:hover { background: #cccccc; }
