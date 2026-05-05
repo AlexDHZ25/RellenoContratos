@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Contratos | Luxury Studio</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="form-container">
+        <header>
+            <h1>Generador de Contrato</h1>
+            <p>Complete los datos para generar el documento legal</p>
+        </header>
+
+        <form id="contratoForm">
+            <section>
+                <h3>Datos del Cliente</h3>
+                <input type="text" id="nombre_cliente" placeholder="Nombre completo del cliente" required>
+                <input type="email" id="email_cliente" placeholder="Correo electrónico">
+                <input type="text" id="telefono_cliente" placeholder="Teléfono">
+            </section>
+
+            <section>
+                <h3>Detalles del Evento</h3>
+                <select id="tipo_evento" onchange="cargarPaquetes()">
+                    <option value="">Seleccione tipo de evento</option>
+                    <option value="xv">XV Años</option>
+                    <option value="boda">Boda</option>
+                </select>
+
+                <select id="select_paquete" disabled onchange="seleccionarPaquete()">
+                    <option value="">Primero seleccione tipo de evento</option>
+                </select>
+
+                <input type="date" id="fecha_evento">
+                <input type="text" id="lugar_evento" placeholder="Lugar del evento (Hacienda, Salón, etc.)">
+            </section>
+
+            <section>
+                <h3>Inversión y Servicios</h3>
+                <label>Monto Total ($)</label>
+                <input type="text" id="monto_total" placeholder="0.00">
+                <label>Servicios Incluidos</label>
+                <textarea id="inclusiones" rows="5"></textarea>
+            </section>
+
+            <button type="button" class="btn-generar" onclick="generarPDF()">Descargar Contrato PDF</button>
+        </form>
+    </div>
+
+    <script src="paquetes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
